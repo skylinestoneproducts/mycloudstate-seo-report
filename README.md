@@ -1,2 +1,3 @@
-# mycloudstate-seo-report
-MyCloudState SEO Audit &amp; Growth Proposal
+# MyCloudState SEO Report
+Static site. Push to GitHub, then import the repo in Vercel (Framework: Other, no build command).
+Edit index.html to change content. Images are in /assets.
